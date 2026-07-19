@@ -127,9 +127,9 @@ Save Model
 
 ---
 
-## Screenshots
+## Prediction Result
 
-ROC_Curve.png
+![Training_Accuracy](Training_Accuracy.png)
 
 ---
 
