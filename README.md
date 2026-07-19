@@ -128,8 +128,18 @@ Save Model
 ---
 
 ## Prediction Result
+### Training Accuracy
 
 ![Training_Accuracy](Training_Accuracy.png)
+
+### Training Loss
+
+![Training_Loss](Training_Loss.png)
+
+### ROC Curve
+
+![ROC_Curve](ROC_Curve.png)
+
 
 ---
 
